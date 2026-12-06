@@ -1,0 +1,43 @@
+{
+  "certificate_id": "C15",
+  "rows": [
+    {
+      "diag_sizes": [
+        3
+      ],
+      "m": 7,
+      "n": 7,
+      "name": "PG(2,2)",
+      "off_diag_entries": [
+        1
+      ],
+      "trace_sum": 21
+    },
+    {
+      "diag_sizes": [
+        3
+      ],
+      "m": 12,
+      "n": 9,
+      "name": "AG(2,3)",
+      "off_diag_entries": [
+        0,
+        1
+      ],
+      "trace_sum": 36
+    },
+    {
+      "diag_sizes": [
+        4
+      ],
+      "m": 13,
+      "n": 13,
+      "name": "PG(2,3)",
+      "off_diag_entries": [
+        1
+      ],
+      "trace_sum": 52
+    }
+  ],
+  "title": "Exact Incidence Gram Matrix Diagonal & {0,1} Off-Diagonal Verification"
+}

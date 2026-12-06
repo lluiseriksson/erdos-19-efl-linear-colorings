@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.olean
+*.ilean
+*.aux
+*.log
+*.out
+*.xdv
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.xdv
+.DS_Store

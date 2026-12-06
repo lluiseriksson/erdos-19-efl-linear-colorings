@@ -1,0 +1,41 @@
+{
+  "certificate_id": "C04",
+  "records": [
+    {
+      "exact_equality": true,
+      "n": 7,
+      "n_choose2": 21,
+      "name": "PG(2,2)_Fano",
+      "sum_choose2": 21
+    },
+    {
+      "exact_equality": true,
+      "n": 9,
+      "n_choose2": 36,
+      "name": "AG(2,3)_Affine",
+      "sum_choose2": 36
+    },
+    {
+      "exact_equality": true,
+      "n": 13,
+      "n_choose2": 78,
+      "name": "PG(2,3)_Proj3",
+      "sum_choose2": 78
+    },
+    {
+      "exact_equality": true,
+      "n": 7,
+      "n_choose2": 21,
+      "name": "NearPencil_7",
+      "sum_choose2": 21
+    },
+    {
+      "exact_equality": true,
+      "n": 11,
+      "n_choose2": 55,
+      "name": "LTS_n11_k5",
+      "sum_choose2": 55
+    }
+  ],
+  "title": "Corradi-De Bruijn-Erdos Quadratic Pair-Capacity Conservation"
+}

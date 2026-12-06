@@ -1,0 +1,136 @@
+{
+  "certificate_id": "C01",
+  "spaces": [
+    {
+      "coloring": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "complete": true,
+      "degeneracy": 6,
+      "greedy_colors": 7,
+      "masks": [
+        112,
+        26,
+        76,
+        38,
+        67,
+        41,
+        21
+      ],
+      "n": 7,
+      "name": "PG(2,2)_Fano",
+      "num_blocks": 7,
+      "pair_coverage": 21
+    },
+    {
+      "coloring": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "complete": true,
+      "degeneracy": 9,
+      "greedy_colors": 4,
+      "masks": [
+        73,
+        146,
+        292,
+        273,
+        98,
+        140,
+        161,
+        266,
+        84,
+        7,
+        56,
+        448
+      ],
+      "n": 9,
+      "name": "AG(2,3)_Affine",
+      "num_blocks": 12,
+      "pair_coverage": 36
+    },
+    {
+      "coloring": [
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "complete": true,
+      "degeneracy": 12,
+      "greedy_colors": 13,
+      "masks": [
+        7680,
+        804,
+        658,
+        4544,
+        2132,
+        1122,
+        4152,
+        1164,
+        2314,
+        4103,
+        2209,
+        1297,
+        585
+      ],
+      "n": 13,
+      "name": "PG(2,3)_Proj3",
+      "num_blocks": 13,
+      "pair_coverage": 78
+    },
+    {
+      "coloring": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "complete": true,
+      "degeneracy": 6,
+      "greedy_colors": 7,
+      "masks": [
+        63,
+        65,
+        66,
+        68,
+        72,
+        80,
+        96
+      ],
+      "n": 7,
+      "name": "NearPencil_7",
+      "num_blocks": 7,
+      "pair_coverage": 21
+    }
+  ],
+  "title": "Classical Complete Linear Spaces & Bitmask Colorings (PG(2,2), AG(2,3), PG(2,3), NP7)"
+}

@@ -1,0 +1,33 @@
+{
+  "certificate_id": "C09",
+  "records": [
+    {
+      "full_descending_colors": 7,
+      "large_block_count": 1,
+      "large_only_colors": 1,
+      "n": 7,
+      "name": "NearPencil_7",
+      "small_edge_count": 6,
+      "within_n": true
+    },
+    {
+      "full_descending_colors": 8,
+      "large_block_count": 11,
+      "large_only_colors": 6,
+      "n": 11,
+      "name": "LTS_n11_k5",
+      "small_edge_count": 12,
+      "within_n": true
+    },
+    {
+      "full_descending_colors": 7,
+      "large_block_count": 1,
+      "large_only_colors": 1,
+      "n": 7,
+      "name": "C03_Trapped_Large",
+      "small_edge_count": 15,
+      "within_n": true
+    }
+  ],
+  "title": "Chang-Lawler Decomposition: Large (>=3) Block Core + Size-2 Residual Coloring"
+}

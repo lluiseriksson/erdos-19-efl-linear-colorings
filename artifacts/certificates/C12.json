@@ -1,0 +1,139 @@
+{
+  "certificate_id": "C12",
+  "rows": [
+    {
+      "k_min": 2,
+      "max_neighbors_any_size": 10,
+      "max_neighbors_size_ge3": 5,
+      "n": 7,
+      "n_minus_k": 5
+    },
+    {
+      "k_min": 2,
+      "max_neighbors_any_size": 12,
+      "max_neighbors_size_ge3": 6,
+      "n": 8,
+      "n_minus_k": 6
+    },
+    {
+      "k_min": 3,
+      "max_neighbors_any_size": 18,
+      "max_neighbors_size_ge3": 9,
+      "n": 9,
+      "n_minus_k": 6
+    },
+    {
+      "k_min": 4,
+      "max_neighbors_any_size": 24,
+      "max_neighbors_size_ge3": 12,
+      "n": 10,
+      "n_minus_k": 6
+    },
+    {
+      "k_min": 5,
+      "max_neighbors_any_size": 30,
+      "max_neighbors_size_ge3": 15,
+      "n": 11,
+      "n_minus_k": 6
+    },
+    {
+      "k_min": 6,
+      "max_neighbors_any_size": 36,
+      "max_neighbors_size_ge3": 18,
+      "n": 12,
+      "n_minus_k": 6
+    },
+    {
+      "k_min": 7,
+      "max_neighbors_any_size": 42,
+      "max_neighbors_size_ge3": 21,
+      "n": 13,
+      "n_minus_k": 6
+    },
+    {
+      "k_min": 8,
+      "max_neighbors_any_size": 48,
+      "max_neighbors_size_ge3": 24,
+      "n": 14,
+      "n_minus_k": 6
+    },
+    {
+      "k_min": 9,
+      "max_neighbors_any_size": 54,
+      "max_neighbors_size_ge3": 27,
+      "n": 15,
+      "n_minus_k": 6
+    },
+    {
+      "k_min": 10,
+      "max_neighbors_any_size": 60,
+      "max_neighbors_size_ge3": 30,
+      "n": 16,
+      "n_minus_k": 6
+    },
+    {
+      "k_min": 11,
+      "max_neighbors_any_size": 66,
+      "max_neighbors_size_ge3": 33,
+      "n": 17,
+      "n_minus_k": 6
+    },
+    {
+      "k_min": 12,
+      "max_neighbors_any_size": 72,
+      "max_neighbors_size_ge3": 36,
+      "n": 18,
+      "n_minus_k": 6
+    },
+    {
+      "k_min": 13,
+      "max_neighbors_any_size": 78,
+      "max_neighbors_size_ge3": 39,
+      "n": 19,
+      "n_minus_k": 6
+    },
+    {
+      "k_min": 14,
+      "max_neighbors_any_size": 84,
+      "max_neighbors_size_ge3": 42,
+      "n": 20,
+      "n_minus_k": 6
+    },
+    {
+      "k_min": 15,
+      "max_neighbors_any_size": 90,
+      "max_neighbors_size_ge3": 45,
+      "n": 21,
+      "n_minus_k": 6
+    },
+    {
+      "k_min": 16,
+      "max_neighbors_any_size": 96,
+      "max_neighbors_size_ge3": 48,
+      "n": 22,
+      "n_minus_k": 6
+    },
+    {
+      "k_min": 17,
+      "max_neighbors_any_size": 102,
+      "max_neighbors_size_ge3": 51,
+      "n": 23,
+      "n_minus_k": 6
+    },
+    {
+      "k_min": 18,
+      "max_neighbors_any_size": 108,
+      "max_neighbors_size_ge3": 54,
+      "n": 24,
+      "n_minus_k": 6
+    },
+    {
+      "k_min": 19,
+      "max_neighbors_any_size": 114,
+      "max_neighbors_size_ge3": 57,
+      "n": 25,
+      "n_minus_k": 6
+    }
+  ],
+  "title": "Left-to-Solve b.card >= n - 6 Large-Block Neighbor Envelope (n = 7..25)"
+}

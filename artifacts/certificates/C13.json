@@ -1,0 +1,38 @@
+{
+  "certificate_id": "C13",
+  "rows": [
+    {
+      "chi_le_n": true,
+      "efl_colors": 7,
+      "matching_frac_lb": "7/2",
+      "n": 7,
+      "name": "PG(2,2)",
+      "star_clique_omega": 3
+    },
+    {
+      "chi_le_n": true,
+      "efl_colors": 4,
+      "matching_frac_lb": "4",
+      "n": 9,
+      "name": "AG(2,3)",
+      "star_clique_omega": 4
+    },
+    {
+      "chi_le_n": true,
+      "efl_colors": 10,
+      "matching_frac_lb": "13/2",
+      "n": 13,
+      "name": "STS(13)",
+      "star_clique_omega": 6
+    },
+    {
+      "chi_le_n": true,
+      "efl_colors": 8,
+      "matching_frac_lb": "23/5",
+      "n": 11,
+      "name": "LTS_n11_k5",
+      "star_clique_omega": 7
+    }
+  ],
+  "title": "Exact Rational Clique, Fractional Lower, and EFL Chromatic Hierarchy"
+}

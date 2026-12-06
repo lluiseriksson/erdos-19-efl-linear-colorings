@@ -1,0 +1,105 @@
+{
+  "certificate_id": "C08",
+  "records": [
+    {
+      "all_degrees_partition_n_minus_1": true,
+      "n": 7,
+      "name": "PG(2,2)",
+      "sample_loads": [
+        [
+          0,
+          3,
+          "3/2"
+        ],
+        [
+          1,
+          3,
+          "3/2"
+        ],
+        [
+          2,
+          3,
+          "3/2"
+        ],
+        [
+          3,
+          3,
+          "3/2"
+        ],
+        [
+          4,
+          3,
+          "3/2"
+        ]
+      ],
+      "vertex_count_checked": 7
+    },
+    {
+      "all_degrees_partition_n_minus_1": true,
+      "n": 9,
+      "name": "AG(2,3)",
+      "sample_loads": [
+        [
+          0,
+          4,
+          "2"
+        ],
+        [
+          1,
+          4,
+          "2"
+        ],
+        [
+          2,
+          4,
+          "2"
+        ],
+        [
+          3,
+          4,
+          "2"
+        ],
+        [
+          4,
+          4,
+          "2"
+        ]
+      ],
+      "vertex_count_checked": 9
+    },
+    {
+      "all_degrees_partition_n_minus_1": true,
+      "n": 11,
+      "name": "LTS_n11_k5",
+      "sample_loads": [
+        [
+          0,
+          4,
+          "25/12"
+        ],
+        [
+          1,
+          5,
+          "13/4"
+        ],
+        [
+          2,
+          5,
+          "13/4"
+        ],
+        [
+          3,
+          5,
+          "13/4"
+        ],
+        [
+          4,
+          5,
+          "13/4"
+        ]
+      ],
+      "vertex_count_checked": 11
+    }
+  ],
+  "title": "Exact Rational Point-Incident Weight & Degree Partition Sum = n - 1"
+}

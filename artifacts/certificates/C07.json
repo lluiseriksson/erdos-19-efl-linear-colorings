@@ -1,0 +1,30 @@
+{
+  "certificate_id": "C07",
+  "families": [
+    {
+      "has_3_disjoint_blocks": false,
+      "max_intersection_degree": 6,
+      "n": 7,
+      "name": "PG(2,2)",
+      "num_blocks": 7,
+      "subcritical_for_efl": true
+    },
+    {
+      "has_3_disjoint_blocks": false,
+      "max_intersection_degree": 12,
+      "n": 13,
+      "name": "PG(2,3)",
+      "num_blocks": 13,
+      "subcritical_for_efl": true
+    },
+    {
+      "has_3_disjoint_blocks": true,
+      "max_intersection_degree": 9,
+      "n": 9,
+      "name": "AG(2,3)",
+      "num_blocks": 12,
+      "subcritical_for_efl": false
+    }
+  ],
+  "title": "Disjoint-Triple Free Subfamily Characterization Across PG(2,2), PG(2,3), AG(2,3)"
+}

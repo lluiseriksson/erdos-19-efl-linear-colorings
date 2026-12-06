@@ -1,0 +1,90 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.0cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{enumitem}
+
+\newtheorem{theorem}{Theorem}[section]
+
+\title{\textbf{Constructive Degeneracy Coloring, Projective Non-Criticality, and Bitmask Kernel Certificates for Erd\H{o}s Problem 19 (EFL)}}
+\author{Lluis Eriksson \\ \small Autonomous Mathematical Discovery Lab (AIRR / MSI + OVH Limburgo Compute)}
+\date{December 6, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The Erd\H{o}s--Faber--Lov\'asz (EFL) conjecture asserts that every linear space (or edge-disjoint union of $n$-cliques sharing pairwise at most one vertex) admits a block-intersection proper coloring in at most $n$ colors. Bridging active formal reduction steps on \texttt{lefttosolve.com} (\texttt{Erdos19.erdos\_19}), we build a pure constructive Lean~4.36.0 kernel (38 theorems, zero \texttt{Mathlib}, zero \texttt{sorry}, zero \texttt{Classical.choice}, compiled under \texttt{-Dwarning\allowbreak AsError=true}) coupled with an AST-pure zero-float exact-$\mathbb{Z}/\mathbb{Q}$ verifier producing 16 SHA-256 certificates (\texttt{C01}--\texttt{C16}) and 66 passing adversarial tests. Our kernel constructively proves finite pigeonhole coloring existence via decidable missing-color search, establishes universal non-criticality of every projective plane $\mathrm{PG}(2, q)$ ($\Delta_{\mathrm{int}} = q(q+1) = n-1 < n$), bounds large-block neighbor capacity by $|B|(n - |B|)$, and certifies both the active $n=11$ ($|b|=5$) regime and a sharp $n=7$ ordering separation where small-first greedy requires $8 > 7$ colors while size-descending greedy succeeds within $n=7$.
+\end{abstract}
+
+\section{Constructive Pigeonhole, Degeneracy, \& Non-Criticality}
+
+Rather than appealing to classical choice over arbitrary subsets, we establish finite color availability inside $[0, C)$ purely constructively via decidable \texttt{findMissing} and list-erasure cardinality.
+
+\begin{theorem}[Constructive EFL Structural Guarantees]
+\leavevmode
+\begin{enumerate}[leftmargin=1.4em,itemsep=2pt]
+  \item \emph{Pigeonhole Coloring} (\texttt{exists\_\allowbreak free\_\allowbreak color\_\allowbreak lt}, \texttt{greedy\_\allowbreak step\_\allowbreak always\_\allowbreak colors}): Whenever an ordering satisfies $|\{j < i : B_j \cap B_i \neq \emptyset\}| < C$ at step $i$, an unused color $c < C$ constructively exists without \texttt{Classical.choice}.
+  \item \emph{Projective Plane Non-Criticality} (\texttt{projective\_\allowbreak plane\_\allowbreak max\_\allowbreak degree\_\allowbreak lt\_\allowbreak n}): For every order $q \ge 1$ with $n = q^2 + q + 1$, every line intersects exactly $(q+1)q = n - 1 < n$ others, proving no projective plane creates a critical subfamily with $\deg_{\mathrm{int}} \ge n$.
+  \item \emph{Large-Block Residual Budget} (\texttt{large\_\allowbreak block\_\allowbreak degree\_\allowbreak bound\_\allowbreak of\_\allowbreak residual}): For any block $B$ of size $k$ whose neighbors all have size $\ge r$, $\deg_{\mathrm{int}}(B)\,(r - 1) \le k(n - k)$, directly constraining \texttt{lefttosolve} regimes with $|b| \ge n - 6$.
+\end{enumerate}
+\end{theorem}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.95\linewidth]{../assets/fig1_efl_families_chromatic.png}
+  \caption{Left: exact EFL chromatic comparison across six benchmark families, showing $\mathrm{AG}(2,3)$ ($\mathrm{deg}+1=10>9$) and $\mathrm{STS}(13)$ ($\mathrm{deg}+1=16>13$) still achieving $\chi \le n$ (\texttt{C14}). Right: universal strict gap $(q+1)q = n - 1 < n$ across $\mathrm{PG}(2,q)$ (\texttt{C06}).}
+  \label{fig:efl_families}
+\end{figure}
+
+\section{Ordering Dichotomy \& Left-to-Solve \texorpdfstring{$n = 11$}{n=11} Regime}
+
+While greedy coloring by degeneracy fails on $K_n$-sparse designs like $\mathrm{AG}(2,3)$ ($\chi = 4 < \mathrm{deg}+1 = 10$) and cyclic $\mathrm{STS}(13)$, naive small-block-first ordering can fail EFL even when size-descending greedy succeeds cleanly. On $n = 7$ points with one $K_4$ block and $12+3$ residual pairs (\texttt{C03}), small-first ordering (\texttt{trapAdvOrder}) fails under $7$ colors and requires $8$, whereas size-descending ordering (\texttt{trapDescOrder}) succeeds within $7$ colors, both certified in Lean kernel \texttt{decide}.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.95\linewidth]{../assets/fig2_greedy_order_separation.png}
+  \caption{Left: constructive $n=7$ ordering dichotomy certified in Lean (\texttt{C03}); small-first forces $8$ colors ($>7$) whereas size-descending holds $\le 7$. Right: neighbor envelope across $|b| \ge n - 6$ (\texttt{C12}).}
+  \label{fig:ordering_trap}
+\end{figure}
+
+Furthermore, our kernel validates the active \texttt{Erdos19.R1.H1.R1.H2.R1.H1.R1.H4.R1.H2.R1.H4} configuration on $n=11$ points (\texttt{C02}) containing a single maximum block $|b|=5$, one size-$4$ block, nine triples ($\le 2$ triples at each point of $b$), and twelve pairs covering all $\binom{11}{2} = 55$ pairs: despite $|b|$ having intersection degree $19 > 11$, its degeneracy is $9$ and size-descending greedy achieves a valid $8$-coloring.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.95\linewidth]{../assets/fig3_lts_n11_k5_structure.png}
+  \caption{Left: explicit valid $8$-coloring across all $23$ blocks of the \texttt{lefttosolve} $n=11$ ($|b|=5$) complete linear space (\texttt{C02}). Right: normalized clique lower bound $\omega_{\mathrm{star}}/n$ vs certified coloring ratio $\chi/n \le 1$ (\texttt{C13}).}
+  \label{fig:lts_n11}
+\end{figure}
+
+\begin{table}[htbp]
+  \centering
+  \small
+  \begin{tabular}{@{}ccccccc@{}}
+    \toprule
+    Family & Points $n$ & Blocks $|L|$ & $\sum \binom{|B|}{2}$ & Degeneracy $+1$ & Certified $\chi$ & Certs / Lean \\
+    \midrule
+    $\mathrm{PG}(2,2)$ (Fano) & $7$ & $7$ & $21$ & $7$ & $7$ & \texttt{C01}, \texttt{decide} \\
+    $\mathrm{NearPencil}(7)$ & $7$ & $7$ & $21$ & $7$ & $7$ & \texttt{C10}, \texttt{decide} \\
+    $K_4 + \mathrm{edges}$ ($n=7$) & $7$ & $16$ & $21$ & $8$ (small-first) & $\le 7$ (desc) & \texttt{C03}, \texttt{decide} \\
+    $\mathrm{AG}(2,3)$ & $9$ & $12$ & $36$ & $10 > 9$ & $4$ & \texttt{C01}, \texttt{decide} \\
+    \texttt{LTS} $n=11$ ($|b|=5$) & $11$ & $23$ & $55$ & $10$ & $8$ & \texttt{C02}, \texttt{decide} \\
+    $\mathrm{PG}(2,3)$ & $13$ & $13$ & $78$ & $13$ & $13$ & \texttt{C01}, \texttt{decide} \\
+    $\mathrm{STS}(13)$ cyclic & $13$ & $26$ & $78$ & $16 > 13$ & $\le 13$ & \texttt{C11, C14} \\
+    \bottomrule
+  \end{tabular}
+  \caption{Verified complete linear-space EFL benchmarks across Lean~4.36.0 and exact-$\mathbb{Z}/\mathbb{Q}$ certificates.}
+  \label{tab:efl_summary}
+\end{table}
+
+\section{Reproducibility \& Audit}
+
+All 38 Lean~4.36.0 theorems compile cleanly on \texttt{ovh-compute} under \texttt{-Dwarning\allowbreak AsError=true} with zero \texttt{sorry} and zero \texttt{Classical.choice}. All 16 SHA-256 certificates (\texttt{C01}--\texttt{C16}) and all 66 adversarial \texttt{pytest} checks pass deterministically with strict zero-float AST verification.
+
+\end{document}

@@ -1,0 +1,101 @@
+{
+  "certificate_count": 16,
+  "certificates": [
+    {
+      "certificate_id": "C01",
+      "file": "C01.json",
+      "sha256": "17d56e0885e23c7f943981a50aa0ce3c323216f3694f429d76f6114e9f3ab573",
+      "title": "Classical Complete Linear Spaces & Bitmask Colorings (PG(2,2), AG(2,3), PG(2,3), NP7)"
+    },
+    {
+      "certificate_id": "C02",
+      "file": "C02.json",
+      "sha256": "dab54bcb916789fbceae453d883c79add3829f6a31a9d7ec212c98c8d87c83e6",
+      "title": "Left-to-Solve Erdos19 n=11 (|b|=5, rest <=4) Complete Linear Space & Coloring"
+    },
+    {
+      "certificate_id": "C03",
+      "file": "C03.json",
+      "sha256": "158816a41e4d8b41c92b944e4115250cdfec78fde8821459fbb2ce735e62d3b3",
+      "title": "Adversarial Small-First Ordering Exceeds n Colors While Size-Descending Succeeds"
+    },
+    {
+      "certificate_id": "C04",
+      "file": "C04.json",
+      "sha256": "46340dda10e63ebde19b1e6e6ff285bf818e00bdea21048f67157483c717f6e1",
+      "title": "Corradi-De Bruijn-Erdos Quadratic Pair-Capacity Conservation"
+    },
+    {
+      "certificate_id": "C05",
+      "file": "C05.json",
+      "sha256": "8486cebdc57db93574021255db18ed21d9cb3b8a1f0a4d1234439d03d3a27e7c",
+      "title": "Large-Block Neighbor Residual Budget <= |B|*(n - |B|)"
+    },
+    {
+      "certificate_id": "C06",
+      "file": "C06.json",
+      "sha256": "27a94c8be848706428c8b406469ef21991b7a5984e82711ada14bb32dd6cf5f5",
+      "title": "Projective Plane Line-Intersection Degree Strictly Below n ((q+1)q = n-1)"
+    },
+    {
+      "certificate_id": "C07",
+      "file": "C07.json",
+      "sha256": "19c09a2fc5cdce713ce1fd13df4c27357998f9b7d2d301d380b039a57fc62635",
+      "title": "Disjoint-Triple Free Subfamily Characterization Across PG(2,2), PG(2,3), AG(2,3)"
+    },
+    {
+      "certificate_id": "C08",
+      "file": "C08.json",
+      "sha256": "94c3de6ff723df9d6f4fa638772ff8633532426739229cf8e4c7414b626c88e7",
+      "title": "Exact Rational Point-Incident Weight & Degree Partition Sum = n - 1"
+    },
+    {
+      "certificate_id": "C09",
+      "file": "C09.json",
+      "sha256": "47b7241a2e81f06b9eabf5922c4a29a22ce8799f2844365ddc0d0943de96ea42",
+      "title": "Chang-Lawler Decomposition: Large (>=3) Block Core + Size-2 Residual Coloring"
+    },
+    {
+      "certificate_id": "C10",
+      "file": "C10.json",
+      "sha256": "e3b12b2e1504ec61f07fa7c9fad2942a12bab5166589aca70ff4de252ee1d7b4",
+      "title": "Near-Pencil Tight Chromatic Saturation (chi = n) for n = 3..7"
+    },
+    {
+      "certificate_id": "C11",
+      "file": "C11.json",
+      "sha256": "e0067987c663d2f30d0c1a391d77a12a127d266cd5a93370797c997896fec4fc",
+      "title": "Steiner Triple System STS(13) Exact Coloring & Degeneracy Benchmark"
+    },
+    {
+      "certificate_id": "C12",
+      "file": "C12.json",
+      "sha256": "914a6ecf75418cbec746c3206a7195ee889e724b985dbb0be9efe4a6aea32ffb",
+      "title": "Left-to-Solve b.card >= n - 6 Large-Block Neighbor Envelope (n = 7..25)"
+    },
+    {
+      "certificate_id": "C13",
+      "file": "C13.json",
+      "sha256": "419b3d72e27a0431f366bc81806efd4ec0cf5ae32fc1a07d9f02c1aecb02419c",
+      "title": "Exact Rational Clique, Fractional Lower, and EFL Chromatic Hierarchy"
+    },
+    {
+      "certificate_id": "C14",
+      "file": "C14.json",
+      "sha256": "57c242accb77afccaadfe03ee5e22c23eae6c945af1095b8275e3aca58807f62",
+      "title": "Intersection-Graph Degeneracy + 1 Threshold Audit Across Six Families"
+    },
+    {
+      "certificate_id": "C15",
+      "file": "C15.json",
+      "sha256": "49698050d89683e90c9daee8a429dadebeb416ca5210b3a8eb3c3872440e5e7e",
+      "title": "Exact Incidence Gram Matrix Diagonal & {0,1} Off-Diagonal Verification"
+    },
+    {
+      "certificate_id": "C16",
+      "file": "C16.json",
+      "sha256": "39a62fbe8730ff029e0ab75fa79b468036840a3501c990ec323711e46706f012",
+      "title": "Cross-Validation Export for Lean 4.36.0 Bitmask Kernel Witnesses"
+    }
+  ]
+}

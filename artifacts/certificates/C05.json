@@ -1,0 +1,51 @@
+{
+  "certificate_id": "C05",
+  "records": [
+    {
+      "budget_exact_slack": 0,
+      "max_block_size": 3,
+      "n": 7,
+      "name": "PG(2,2)",
+      "neighbor_count": 6,
+      "neighbor_residual_sum": 12,
+      "theoretical_budget": 12
+    },
+    {
+      "budget_exact_slack": 0,
+      "max_block_size": 3,
+      "n": 9,
+      "name": "AG(2,3)",
+      "neighbor_count": 9,
+      "neighbor_residual_sum": 18,
+      "theoretical_budget": 18
+    },
+    {
+      "budget_exact_slack": 0,
+      "max_block_size": 4,
+      "n": 13,
+      "name": "PG(2,3)",
+      "neighbor_count": 12,
+      "neighbor_residual_sum": 36,
+      "theoretical_budget": 36
+    },
+    {
+      "budget_exact_slack": 0,
+      "max_block_size": 6,
+      "n": 7,
+      "name": "NP_7",
+      "neighbor_count": 6,
+      "neighbor_residual_sum": 6,
+      "theoretical_budget": 6
+    },
+    {
+      "budget_exact_slack": 0,
+      "max_block_size": 5,
+      "n": 11,
+      "name": "LTS_n11_k5",
+      "neighbor_count": 19,
+      "neighbor_residual_sum": 30,
+      "theoretical_budget": 30
+    }
+  ],
+  "title": "Large-Block Neighbor Residual Budget <= |B|*(n - |B|)"
+}

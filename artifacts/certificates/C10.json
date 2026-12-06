@@ -1,0 +1,41 @@
+{
+  "certificate_id": "C10",
+  "families": [
+    {
+      "greedy_colors": 3,
+      "max_block": 2,
+      "n": 3,
+      "num_blocks": 3,
+      "pair_coverage": 3
+    },
+    {
+      "greedy_colors": 4,
+      "max_block": 3,
+      "n": 4,
+      "num_blocks": 4,
+      "pair_coverage": 6
+    },
+    {
+      "greedy_colors": 5,
+      "max_block": 4,
+      "n": 5,
+      "num_blocks": 5,
+      "pair_coverage": 10
+    },
+    {
+      "greedy_colors": 6,
+      "max_block": 5,
+      "n": 6,
+      "num_blocks": 6,
+      "pair_coverage": 15
+    },
+    {
+      "greedy_colors": 7,
+      "max_block": 6,
+      "n": 7,
+      "num_blocks": 7,
+      "pair_coverage": 21
+    }
+  ],
+  "title": "Near-Pencil Tight Chromatic Saturation (chi = n) for n = 3..7"
+}

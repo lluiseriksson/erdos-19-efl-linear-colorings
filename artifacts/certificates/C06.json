@@ -1,0 +1,139 @@
+{
+  "certificate_id": "C06",
+  "records": [
+    {
+      "line_intersection_degree": 2,
+      "line_size": 2,
+      "n_points": 3,
+      "q": 1,
+      "strict_margin_below_n": 1
+    },
+    {
+      "line_intersection_degree": 6,
+      "line_size": 3,
+      "n_points": 7,
+      "q": 2,
+      "strict_margin_below_n": 1
+    },
+    {
+      "line_intersection_degree": 12,
+      "line_size": 4,
+      "n_points": 13,
+      "q": 3,
+      "strict_margin_below_n": 1
+    },
+    {
+      "line_intersection_degree": 20,
+      "line_size": 5,
+      "n_points": 21,
+      "q": 4,
+      "strict_margin_below_n": 1
+    },
+    {
+      "line_intersection_degree": 30,
+      "line_size": 6,
+      "n_points": 31,
+      "q": 5,
+      "strict_margin_below_n": 1
+    },
+    {
+      "line_intersection_degree": 42,
+      "line_size": 7,
+      "n_points": 43,
+      "q": 6,
+      "strict_margin_below_n": 1
+    },
+    {
+      "line_intersection_degree": 56,
+      "line_size": 8,
+      "n_points": 57,
+      "q": 7,
+      "strict_margin_below_n": 1
+    },
+    {
+      "line_intersection_degree": 72,
+      "line_size": 9,
+      "n_points": 73,
+      "q": 8,
+      "strict_margin_below_n": 1
+    },
+    {
+      "line_intersection_degree": 90,
+      "line_size": 10,
+      "n_points": 91,
+      "q": 9,
+      "strict_margin_below_n": 1
+    },
+    {
+      "line_intersection_degree": 110,
+      "line_size": 11,
+      "n_points": 111,
+      "q": 10,
+      "strict_margin_below_n": 1
+    },
+    {
+      "line_intersection_degree": 132,
+      "line_size": 12,
+      "n_points": 133,
+      "q": 11,
+      "strict_margin_below_n": 1
+    },
+    {
+      "line_intersection_degree": 156,
+      "line_size": 13,
+      "n_points": 157,
+      "q": 12,
+      "strict_margin_below_n": 1
+    },
+    {
+      "line_intersection_degree": 182,
+      "line_size": 14,
+      "n_points": 183,
+      "q": 13,
+      "strict_margin_below_n": 1
+    },
+    {
+      "line_intersection_degree": 210,
+      "line_size": 15,
+      "n_points": 211,
+      "q": 14,
+      "strict_margin_below_n": 1
+    },
+    {
+      "line_intersection_degree": 240,
+      "line_size": 16,
+      "n_points": 241,
+      "q": 15,
+      "strict_margin_below_n": 1
+    },
+    {
+      "line_intersection_degree": 272,
+      "line_size": 17,
+      "n_points": 273,
+      "q": 16,
+      "strict_margin_below_n": 1
+    },
+    {
+      "line_intersection_degree": 306,
+      "line_size": 18,
+      "n_points": 307,
+      "q": 17,
+      "strict_margin_below_n": 1
+    },
+    {
+      "line_intersection_degree": 342,
+      "line_size": 19,
+      "n_points": 343,
+      "q": 18,
+      "strict_margin_below_n": 1
+    },
+    {
+      "line_intersection_degree": 380,
+      "line_size": 20,
+      "n_points": 381,
+      "q": 19,
+      "strict_margin_below_n": 1
+    }
+  ],
+  "title": "Projective Plane Line-Intersection Degree Strictly Below n ((q+1)q = n-1)"
+}

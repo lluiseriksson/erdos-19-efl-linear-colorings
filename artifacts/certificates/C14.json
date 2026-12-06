@@ -1,0 +1,66 @@
+{
+  "certificate_id": "C14",
+  "rows": [
+    {
+      "avg_degree": "6",
+      "degeneracy": 6,
+      "degeneracy_plus_1": 7,
+      "greedy_degeneracy_proves_efl": true,
+      "max_degree": 6,
+      "n": 7,
+      "name": "PG(2,2)",
+      "num_blocks": 7
+    },
+    {
+      "avg_degree": "9",
+      "degeneracy": 9,
+      "degeneracy_plus_1": 10,
+      "greedy_degeneracy_proves_efl": false,
+      "max_degree": 9,
+      "n": 9,
+      "name": "AG(2,3)",
+      "num_blocks": 12
+    },
+    {
+      "avg_degree": "12",
+      "degeneracy": 12,
+      "degeneracy_plus_1": 13,
+      "greedy_degeneracy_proves_efl": true,
+      "max_degree": 12,
+      "n": 13,
+      "name": "PG(2,3)",
+      "num_blocks": 13
+    },
+    {
+      "avg_degree": "15",
+      "degeneracy": 15,
+      "degeneracy_plus_1": 16,
+      "greedy_degeneracy_proves_efl": false,
+      "max_degree": 15,
+      "n": 13,
+      "name": "STS(13)",
+      "num_blocks": 26
+    },
+    {
+      "avg_degree": "12",
+      "degeneracy": 9,
+      "degeneracy_plus_1": 10,
+      "greedy_degeneracy_proves_efl": true,
+      "max_degree": 19,
+      "n": 11,
+      "name": "LTS_n11_k5",
+      "num_blocks": 23
+    },
+    {
+      "avg_degree": "6",
+      "degeneracy": 6,
+      "degeneracy_plus_1": 7,
+      "greedy_degeneracy_proves_efl": true,
+      "max_degree": 6,
+      "n": 7,
+      "name": "NearPencil_7",
+      "num_blocks": 7
+    }
+  ],
+  "title": "Intersection-Graph Degeneracy + 1 Threshold Audit Across Six Families"
+}

@@ -1,0 +1,27 @@
+{
+  "certificate_id": "C11",
+  "systems": [
+    {
+      "blocks": 7,
+      "colors": 7,
+      "degeneracy": 6,
+      "n": 7,
+      "name": "STS(7)_PG22"
+    },
+    {
+      "blocks": 12,
+      "colors": 4,
+      "degeneracy": 9,
+      "n": 9,
+      "name": "STS(9)_AG23"
+    },
+    {
+      "blocks": 26,
+      "colors": 10,
+      "degeneracy": 15,
+      "n": 13,
+      "name": "STS(13)_Cyclic"
+    }
+  ],
+  "title": "Steiner Triple System STS(13) Exact Coloring & Degeneracy Benchmark"
+}
